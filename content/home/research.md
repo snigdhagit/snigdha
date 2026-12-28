@@ -1,7 +1,5 @@
 +++
-# A Demo section created with the Blank widget.
-# Any elements can be added in the body: https://sourcethemes.com/academic/docs/writing-markdown-latex/
-# Add more sections by duplicating this file and customizing to your requirements.
+# Research section: recent research (always visible) and foundational contributions (expandable).
 
 widget = "blank"  # See https://sourcethemes.com/academic/docs/page-builder/
 headless = true  # This file represents a page section.
@@ -54,177 +52,85 @@ subtitle = ""
 
 +++
 
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+<div class="sp-research">
+<h2 class="sp-h">Recent research</h2>
+<div class="sp-group">
+<h3 class="sp-gh">Interpretable and trustworthy predictions from black-box AI</h3>
+<ul class="sp-list">
+<li><a href="https://arxiv.org/abs/2612.19021" target="_blank" rel="noopener">Individualized predictive uncertainty via distributional random forests</a><span class="sp-meta">Preprint · 2026</span><span class="sp-desc">Nonparametric prediction intervals around any base model, including pretrained foundation models, that adapt to unknown heterogeneity and come with interpretable local diagnostics.</span></li>
+<li><a href="https://arxiv.org/abs/2608.23538" target="_blank" rel="noopener">Interpretable AI with local distillation</a><span class="sp-meta">Preprint · 2026</span><span class="sp-desc">At each query point, an AI teacher guides a sparse linear student that matches its accuracy, with stable feature selection and coefficients that can be directly interpreted.</span></li>
+</ul>
+</div>
+<div class="sp-group">
+<h3 class="sp-gh">Flexible selective inference: making full use of the data</h3>
+<ul class="sp-list">
+<li><a href="https://arxiv.org/abs/2506.01150" target="_blank" rel="noopener">Flexible selective inference with flow-based transport maps</a><span class="sp-meta">Journal of the American Statistical Association (accepted) · 2026</span><span class="sp-desc">Flow-based generative models approximate complex conditional distributions, enabling valid inference even when the selection event lacks an analytical description.</span></li>
+<li><a href="https://arxiv.org/abs/2607.18545" target="_blank" rel="noopener">Flexible inference for winners with conditional validity</a><span class="sp-meta">Preprint · 2026</span><span class="sp-desc">A data-adaptive exponential mechanism corrects the overoptimism of the winner's curse, yielding shorter intervals than existing methods while selecting nearly as well as standard top-k.</span></li>
+<li><a href="https://arxiv.org/abs/2512.06522" target="_blank" rel="noopener">Hierarchical clustering with confidence</a><span class="sp-meta">Preprint · 2025</span><span class="sp-desc">Valid p-values at every merge of the dendrogram, used to estimate the number of clusters with a probabilistic guarantee against overestimation and to identify stable clustering structure.</span></li>
+</ul>
+</div>
+<div class="sp-group">
+<h3 class="sp-gh">Rethinking cross-validation: beyond sample splitting</h3>
+<ul class="sp-list">
+<li><a href="https://academic.oup.com/jrsssb/article/88/5/1785/8677829" target="_blank" rel="noopener">Cross-validation with antithetic Gaussian randomization</a><span class="sp-meta">Journal of the Royal Statistical Society Series B · 2026</span><span class="sp-desc">A simple, principled, and computationally efficient approach to cross-validation for settings where sample splitting fails, with near-zero bias at no cost in variance.</span></li>
+<li><a href="https://arxiv.org/abs/2608.08089" target="_blank" rel="noopener">On the optimality of antithetic randomization for cross-validation</a><span class="sp-meta">Preprint · 2026</span><span class="sp-desc">The antithetic Gaussian scheme is minimax optimal, with rates that extend to nonsmooth estimators.</span></li>
+</ul>
+</div>
+<h2 class="sp-h sp-h2">Earlier research</h2>
+<p class="sp-gt sp-lead">Click a theme to see its papers.</p>
+<details class="sp-theme">
+<summary><span class="sp-st">Tractable and powerful selective inference</span><span class="sp-count">3 papers</span></summary>
+<ul class="sp-list">
+<li><a href="https://projecteuclid.org/journals/annals-of-statistics/volume-49/issue-5/Integrative-methods-for-post-selection-inference-under-convex-constraints/10.1214/21-AOS2057.short" target="_blank" rel="noopener">Integrative methods for post-selection inference under convex constraints</a><span class="sp-meta">Annals of Statistics · 2021</span><span class="sp-desc">A tractable selective likelihood, built with convex optimization tools, that brings the full Bayesian machinery to post-selection inference.</span></li>
+<li><a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2022.2081575" target="_blank" rel="noopener">Approximate selective inference via maximum likelihood</a><span class="sp-meta">Journal of the American Statistical Association · 2022</span><span class="sp-desc">Wald-type inference from an approximate selective MLE and Fisher information, both computed by a convex program grounded in large-deviation theory.</span></li>
+<li><a href="https://academic.oup.com/biomet/advance-article-abstract/doi/10.1093/biomet/asae019/7639974" target="_blank" rel="noopener">Exact selective inference with randomization</a><span class="sp-meta">Biometrika · 2024</span><span class="sp-desc">A conditioning set that yields a pivot in closed form, enabling exact selective inference with randomization.</span></li>
+</ul>
+</details>
+<details class="sp-theme">
+<summary><span class="sp-st">Selective inference beyond polyhedral constraints</span><span class="sp-count">3 papers</span></summary>
+<ul class="sp-list">
+<li><a href="https://www.jmlr.org/papers/volume24/21-1186/21-1186.pdf" target="_blank" rel="noopener">Approximate post-selective inference for regression with the group LASSO</a><span class="sp-meta">Journal of Machine Learning Research · 2023</span><span class="sp-desc">Consistent Bayesian selective inference after group selection, enabling reliable interval estimation even when the selection event is not polyhedral.</span></li>
+<li><a href="https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-19/issue-2/Selective-inference-using-randomized-group-lasso-estimators-for-general-models/10.1214/25-EJS2416.pdf" target="_blank" rel="noopener">Selective inference using randomized group lasso estimators for general models</a><span class="sp-meta">Electronic Journal of Statistics · 2025</span><span class="sp-desc">Selective inference from a selective likelihood, beyond Gaussian models, covering a broad class of M-estimation problems.</span></li>
+<li><a href="https://arxiv.org/abs/2503.24311" target="_blank" rel="noopener">Selective inference in graphical models via maximum likelihood</a><span class="sp-meta">Preprint · 2025</span><span class="sp-desc">Valid inference on functionals of edge values after randomized graphical lasso selection, through a selective likelihood and its maximum likelihood estimate.</span></li>
+</ul>
+</details>
+<details class="sp-theme">
+<summary><span class="sp-st">Distribution-free selective inference</span><span class="sp-count">3 papers</span></summary>
+<ul class="sp-list">
+<li><a href="https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-6/Carving-model-free-inference/10.1214/23-AOS2318.short" target="_blank" rel="noopener">Carving model-free inference</a><span class="sp-meta">Annals of Statistics · 2023</span><span class="sp-desc">The first theoretical basis for data carving, which, like data splitting, selects on a subset of the data but, unlike splitting, uses the full dataset for inference.</span></li>
+<li><a href="https://arxiv.org/abs/2411.15908" target="_blank" rel="noopener">Selective inference for time-varying effect moderation</a><span class="sp-meta">Preprint · 2024</span><span class="sp-desc">Valid inference for causal effect moderators, uncovering signals that high-dimensional analyses bury in noise while guarding against the false positives of marginal analyses.</span></li>
+<li><a href="https://www.jmlr.org/papers/v26/23-0309.html" target="_blank" rel="noopener">Selective inference with distributed data</a><span class="sp-meta">Journal of Machine Learning Research · 2025</span><span class="sp-desc">Communication-efficient selective inference for distributed data, using low-dimensional summaries to quantify uncertainty after model selection.</span></li>
+</ul>
+</details>
+</div>
 <style>
-.alert {
-  padding: 20px;
-  background-color: #B2EBF2;
-  color: #091f29;
-  }
-  .closebtn {
-  margin-left: 15px;
-  color: white;
-  font-weight: bold;
-  float: right;
-  font-size: 22px;
-  line-height: 20px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-.closebtn:hover {
-  color: black;
-}
+.sp-research { --sp-accent: #1B5E3A; --sp-rule: rgba(127,127,127,.22); --sp-muted: rgba(100,100,100,.85); }
+body.dark .sp-research { --sp-accent: #6fbf8f; --sp-muted: rgba(200,200,200,.7); }
+.sp-research .sp-h { font-size: 1.6rem; font-weight: 700; margin: 0 0 1.25rem; }
+.sp-research .sp-h2 { margin-top: 2.75rem; }
+.sp-research .sp-group { margin-bottom: 1.75rem; }
+.sp-research .sp-gh { font-size: 1.1rem; font-weight: 700; color: var(--sp-accent); margin: 0; padding-left: .75rem; border-left: 3px solid var(--sp-accent); }
+.sp-research .sp-gt { font-style: italic; font-size: .92rem; color: var(--sp-muted); margin: .2rem 0 .5rem; padding-left: calc(.75rem + 3px); }
+.sp-research .sp-lead { padding-left: 0; margin-top: -.75rem; margin-bottom: .75rem; }
+.sp-research .sp-list { list-style: none; margin: 0; padding: 0 0 0 calc(.75rem + 3px); }
+.sp-research .sp-list li { padding: .7rem 0; border-bottom: 1px solid var(--sp-rule); line-height: 1.5; }
+.sp-research .sp-list li:last-child { border-bottom: 0; }
+.sp-research .sp-list li > a:first-child { font-weight: 700; color: inherit; text-decoration: none; }
+.sp-research .sp-list li > a:first-child:hover { color: var(--sp-accent); text-decoration: underline; }
+.sp-research .sp-meta { display: block; font-size: .82rem; color: var(--sp-accent); margin: .1rem 0 .2rem; }
+.sp-research .sp-desc { display: block; font-size: .95rem; }
+.sp-research .sp-companion { display: block; font-size: .85rem; color: var(--sp-muted); margin-top: .3rem; }
+.sp-research .sp-companion a { color: inherit; text-decoration: underline; }
+.sp-research .sp-theme { border-top: 1px solid var(--sp-rule); }
+.sp-research .sp-theme:last-of-type { border-bottom: 1px solid var(--sp-rule); }
+.sp-research .sp-theme summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .8rem 0; cursor: pointer; list-style: none; }
+.sp-research .sp-theme summary::-webkit-details-marker { display: none; }
+.sp-research .sp-st { font-weight: 700; font-size: 1.02rem; }
+.sp-research .sp-st::before { content: "+"; display: inline-block; width: 1.25rem; color: var(--sp-accent); font-weight: 700; }
+.sp-research .sp-theme[open] .sp-st::before { content: "\2212"; }
+.sp-research .sp-theme summary:hover .sp-st { color: var(--sp-accent); }
+.sp-research .sp-count { font-size: .8rem; color: var(--sp-muted); white-space: nowrap; }
+.sp-research .sp-theme .sp-list { padding-left: 1.25rem; padding-bottom: .5rem; }
+.sp-research .sp-all { margin-top: 1.25rem; font-size: .92rem; }
+.sp-research .sp-all a { color: var(--sp-accent); }
 </style>
-</head>
-
-
-<br>
-
-
-<div class="alert"> 
-<p> <font size="+1.5"><b><span style="color: #00008B">Flexible Data-Adaptive Approaches to Modern Inference</span></b></font>: Under this theme, my work focuses on developing new methods for sound statistical inference on data-adaptive targets. These methods draw on ideas from [<a href="https://arxiv.org/pdf/2506.01150">generative modeling</a>], [<a href="https://arxiv.org/pdf/2511.15068">privacy and AI</a>]. Common to these techniques is that they bypass the difficult task of deriving typically case-specific analytical descriptions of the selection process.
-</p>
-
-   
-<details>
-    <summary>Key papers:</summary>
-    <ul class="publications-list">
-        <li>Sifan Liu, and <b><font color=#2B0539>Snigdha Panigrahi</font></b>. <b> Flexible Selective Inference with Flow-based Transport Maps </b>. 2025. [<a href="https://arxiv.org/pdf/2506.01150">arxiv</a>]</li>
-        <li>Soham Bakshi, and <b><font color=#2B0539>Snigdha Panigrahi</font></b>. <b> Classification Trees with Valid Inference via the Exponential Mechanism </b>. 2025. [<a href="https://arxiv.org/pdf/2511.15068">arxiv</a>]</li>
-     </ul>
-</details>
-
-</div> 
-
-
-<div class="alert"> 
-<p> <font size="+1.5"><b><span style="color: #00008B">Inference for unsupervised learning algorithms</span></b></font>: My more recent efforts focus on developing inferential methodologies for data-adaptive targets arising in various learning settings, including unsupervised learning. This line of work introduces novel inferential techniques for widely used exploratory tools such as [<a href="https://arxiv.org/abs/2402.16725">PCA</a>]  and [<a href="http://arxiv.org/abs/2512.06522">clustering</a>].
-</p>
-
-   
-<details>
-    <summary>Key papers:</summary>
-    <ul class="publications-list">
-        <li>Ronan Perry, <b><font color=#2B0539>Snigdha Panigrahi</font></b>, Jacob Bien, and Daniela Witten.
-   <b> Inference on the proportion of variance explained in principal component analysis</b>. 2025. Journal of the American Statistical Association (Accepted). [<a href="https://arxiv.org/abs/2402.16725">link</a>]</li>
-        <li>Di Wu, Jacob Bien and <b><font color=#2B0539>Snigdha Panigrahi</font></b>. <b> Hierarchical Clustering with Confidence </b>. 2025. [<a href="http://arxiv.org/abs/2512.06522">link</a>] </li>
-     </ul>
-</details>
-
-</div> 
-
-<div class="alert"> 
-<p> <font size="+1.5"><b><span style="color: #00008B">Antithetic randomization</span></b></font>:  [<a href="https://arxiv.org/abs/2412.14423">Antithetic Gaussian randomization</a>] is proposed as a cross-validation method for reliable assessment of model performance in settings where standard sample splitting is infeasible, such as with non-i.i.d. data. This approach achieves near-zero bias without paying a price in variance, thereby outperforming existing randomization alternatives.
-</p>
-
-   
-<details>
-    <summary>Key papers:</summary>
-    <ul class="publications-list">
-         <li> Srijan Chattopadhyay, Sifan Liu, and <b><font color=#2B0539>Snigdha Panigrahi</font></b>.
-   <b> On the Optimality of Antithetic Randomization for Cross-Validation. 2026 </b>.  [<a href="https://arxiv.org/pdf/2608.08089">link</a>] </li>
-        <li>Sifan Liu, <b><font color=#2B0539>Snigdha Panigrahi</font></b>, and Jake A. Soloff. <b> Cross-Validation with Antithetic Gaussian Randomization</b>. 2026. Journal of the Royal Statistical Society Series B (Accepted).[<a href="https://arxiv.org/abs/2412.14423">link</a>]</li>
-     </ul>
-</details>
-
-</div> 
-
-
-
-  
-<div class="alert"> 
-<p> <font size="+1.5"><b><span style="color: #00008B">Distribution-free selective inference</span></b></font>: This line of research expands the scope of selective inference beyond normal data. My [<a href="https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-6/Carving-model-free-inference/10.1214/23-AOS2318.short">work</a>] provides a first-of-its-kind theoretical basis for <b><span style="color: #00008B">data carving</span></b>, a new class of inferential methods that, like data splitting, uses a subset of the data for selection but, unlike splitting, utilizes the full dataset for selective (or post-selection) inference.
-</p>
-
-The proof techniques developed have advanced selective inference in semi- and nonparametric settings where it was previously unavailable, including, for example, [<a href="https://arxiv.org/abs/2411.15908">causal effect moderation</a>] and [<a href="https://arxiv.org/abs/2404.03059">quantile regression</a>].
-
-   
-<details>
-    <summary>Key papers:</summary>
-    <ul class="publications-list">
-        <li><b><font color=#2B0539>Snigdha Panigrahi</font></b>.  <b>Carving model-free inference</b>. 2023.  Annals of Statistics. [<a href="https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-6/Carving-model-free-inference/10.1214/23-AOS2318.short">link</a>] </li>
-        <li>Soham Bakshi, Walter Dempsey, and <b><font color=#2B0539>Snigdha Panigrahi</font></b>.  <b>Selective Inference for Time-varying Effect Moderation</b>. 2024+. [<a href="https://arxiv.org/abs/2411.15908">link</a>] </li>
-        <li>Yumeng Wang, <b><font color=#2B0539>Snigdha Panigrahi</font></b>, and Xuming He.  <b> Asymptotically-exact selective inference for quantile regression</b>. 2025. Annals of Statistics (Accepted). [<a href="https://arxiv.org/abs/2404.03059">link</a>] </li>
-    </ul>
-</details>
-
-</div> 
-
-
-<div class="alert"> 
-<p> <font size="+1.5"><b><span style="color: #00008B">Selective inference beyond polyhedral constraints</span></b></font>: This line of research develops a simple Gaussian randomization scheme that enables feasible inference for selection events that do not satisfy polyhedral constraints. By contrast, early work in the area, e.g.,  [<a href="https://projecteuclid.org/journals/annals-of-statistics/volume-44/issue-3/Exact-post-selection-inference-with-application-to-the-lasso/10.1214/15-AOS1371.full">Lee et al. (2016)</a>], rely on a polyhedral representation of the selection event.
-
-These randomization techniques make selective inference feasible across a broad range of learning problems, including the selection of [<a href="https://www.jmlr.org/papers/volume24/21-1186/21-1186.pdf">groups of variables</a>] via group lasso–type penalties, models fitted through [<a href="https://projecteuclid.org/journals/annals-of-applied-statistics/volume-18/issue-1/Selective-inference-for-sparse-multitask-regression-with-applications-in-neuroimaging/10.1214/23-AOAS1796.short">multi-task learning</a>], and dependence structure learned through [<a href="https://arxiv.org/pdf/2312.16734.pdf">graph- or network-analysis</a>].   
-
-<details>
-    <summary>Key papers:</summary>
-    <ul class="publications-list">
-        <li><b><font color=#2B0539>Snigdha Panigrahi</font></b>, Peter W. Macdonald, and Daniel Kessler. <b>Approximate Post-Selective Inference for Regression with
-the Group LASSO</b>. 2023. Journal of Machine Learning Research. [<a href="https://www.jmlr.org/papers/volume24/21-1186/21-1186.pdf">link</a>] </li>
-        <li><b><font color=#2B0539>Snigdha Panigrahi</font></b>, Natasha Stewart, Chandra Sripada, and Elizaveta Levina.
-   <b>Selective Inference for Sparse Multitask Regression with Applications in Neuroimaging</b>. 2024.  Annals of Applied Statistics. [<a href="https://projecteuclid.org/journals/annals-of-applied-statistics/volume-18/issue-1/Selective-inference-for-sparse-multitask-regression-with-applications-in-neuroimaging/10.1214/23-AOAS1796.short">link</a>]</li>
-        <li>Yiling Huang, <b> <font color=#2B0539>Snigdha Panigrahi</font></b>, and Walter Dempsey. <b>Selective Inference for Sparse Graphs via Neighborhood Selection</b>. 2025. Electronic Journal of Statistics.  [<a href="https://arxiv.org/pdf/2312.16734.pdf">link</a>] </li>
-        <li>Sofia Guglielmini, Gerda Claeskens, and <b><font color=#2B0539>Snigdha Panigrahi</font></b>. <b> Selective Inference in Graphical Models via Maximum Likelihood</b>. 2025+. [<a href="https://arxiv.org/abs/2503.24311">link</a>]</li>
-    </ul>
-</details>
-
-</div> 
-
-
-
-
-<div class="alert"> 
-<p> <font size="+1.5"><b><span style="color: #00008B">Tractable and powerful selective inference</span></b></font>: My work, under this theme, develops: (i) sampling methods, leveraging the benefits of a full [<a href="https://projecteuclid.org/journals/annals-of-statistics/volume-49/issue-5/Integrative-methods-for-post-selection-inference-under-convex-constraints/10.1214/21-AOS2057.short">Bayesian</a>]  machinery, (ii) probabilistic [<a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2022.2081575">approximation</a>] techniques that rely on convex analysis and large deviation theory, (iii) [<a href="https://academic.oup.com/biomet/advance-article-abstract/doi/10.1093/biomet/asae019/7639974">exact</a>] methods by identifying an appropriate conditioning set. 
-
-These advances have led to a general M-estimation framework for selective inference that accommodates both likelihood-based and more general models, as developed [<a href="https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-19/issue-2/Selective-inference-using-randomized-group-lasso-estimators-for-general-models/10.1214/25-EJS2416.pdf">here</a>].
-
-<details>
-    <summary>Key papers:</summary>
-    <ul class="publications-list">
-       <li><b><font color=#2B0539>Snigdha Panigrahi</font></b>,  Jonathan Taylor, and Asaf Weinstein.
-    <b>Integrative methods for post-selection inference under convex constraints</b>. 2021. Annals of Statistics. [<a href="https://projecteuclid.org/journals/annals-of-statistics/volume-49/issue-5/Integrative-methods-for-post-selection-inference-under-convex-constraints/10.1214/21-AOS2057.short">link</a>]  </li>
-        <li><b><font color=#2B0539>Snigdha Panigrahi</font></b> and Jonathan Taylor. <b> Approximate selective inference via maximum likelihood</b>. 2022. Journal of the American Statistical Association  [<a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2022.2081575">link</a>]</li>
-        <li> <b><font color=#2B0539>Snigdha Panigrahi</font></b>, Kevin Fry, and Jonathan Taylor.
-   <b> Exact Selective Inference with Randomization</b>. 2024. Biometrika. [<a href="https://academic.oup.com/biomet/advance-article-abstract/doi/10.1093/biomet/asae019/7639974">link</a>] </li>
-        <li>Yiling Huang, Sarah Pirenne, <b> <font color=#2B0539>Snigdha Panigrahi</font></b>, and Gerda Claeskens.
-   <b>Selective Inference using Randomized Group Lasso Estimators for General Models</b>. 2025.  Electronic Journal of Statistics. [<a href="https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-19/issue-2/Selective-inference-using-randomized-group-lasso-estimators-for-general-models/10.1214/25-EJS2416.pdf">link</a>]</li>
-    </ul>
-</details>
-
-</div> 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
