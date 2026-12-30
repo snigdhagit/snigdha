@@ -56,7 +56,7 @@ subtitle = ""
 <div class="sp-recent">
 <h2 class="sp-h">Recent work</h2>
 <div class="sp-group">
-<h3 class="sp-gh">Trustworthy AI: individualized, transparent predictions<span class="sp-idea">interpretable AI</span><span class="sp-idea">local distillation</span><span class="sp-idea">predictive uncertainty</span></h3>
+<h3 class="sp-gh">Trustworthy AI: individualized, interpretable predictions<span class="sp-idea">interpretable AI</span><span class="sp-idea">local distillation</span><span class="sp-idea">predictive uncertainty</span></h3>
 <ul class="sp-list">
 <li><a href="https://arxiv.org/pdf/2612.19021" target="_blank" rel="noopener">Individualized predictive uncertainty via distributional random forests</a><span class="sp-with">(with Erin Craig and Jeffrey Näf)</span><span class="sp-meta">Preprint · 2026<span class="sp-links"><a href="https://arxiv.org/pdf/2612.19021" target="_blank" rel="noopener">arXiv</a></span></span><span class="sp-desc">Nonparametric prediction intervals around any base model, including pretrained foundation models, that adapt to unknown heterogeneity and come with interpretable local diagnostics.</span></li>
 <li><a href="https://arxiv.org/pdf/2608.23538" target="_blank" rel="noopener">Interpretable AI with local distillation</a><span class="sp-with">(with Erin Craig and Yiling Huang)</span><span class="sp-meta">Preprint · 2026<span class="sp-links"><a href="https://arxiv.org/pdf/2608.23538" target="_blank" rel="noopener">arXiv</a></span></span><span class="sp-desc">At each query point, an AI teacher guides a sparse linear student that matches its accuracy, with stable feature selection and coefficients that can be directly interpreted.</span></li>
