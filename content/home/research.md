@@ -71,7 +71,7 @@ subtitle = ""
 </ul>
 </div>
 <div class="sp-group">
-<h3 class="sp-gh">Rethinking cross-validation: beyond sample splitting<span class="sp-idea">antithetic CV</span></h3>
+<h3 class="sp-gh">Rethinking cross-validation: beyond sample splitting<span class="sp-idea">antithetic correlation</span></h3>
 <ul class="sp-list">
 <li><a href="https://academic.oup.com/jrsssb/article/88/5/1785/8677829" target="_blank" rel="noopener">Cross-validation with antithetic Gaussian randomization</a><span class="sp-with">(with Sifan Liu and Jake Soloff)</span><span class="sp-meta">Journal of the Royal Statistical Society Series B · 2026<span class="sp-links"><a href="https://academic.oup.com/jrsssb/article/88/5/1785/8677829" target="_blank" rel="noopener">paper</a> <a href="https://arxiv.org/abs/2412.14423" target="_blank" rel="noopener">arXiv</a></span></span><span class="sp-desc">A simple, principled, and computationally efficient approach to cross-validation for settings where sample splitting fails, with near-zero bias at no cost in variance.</span></li>
 <li><a href="https://arxiv.org/pdf/2608.08089" target="_blank" rel="noopener">On the optimality of antithetic randomization for cross-validation</a><span class="sp-with">(with Srijan Chattopadhyay and Sifan Liu)</span><span class="sp-meta">Preprint · 2026<span class="sp-links"><a href="https://arxiv.org/pdf/2608.08089" target="_blank" rel="noopener">arXiv</a></span></span><span class="sp-desc">The antithetic Gaussian scheme is minimax optimal, with rates that extend to nonsmooth estimators.</span></li>
